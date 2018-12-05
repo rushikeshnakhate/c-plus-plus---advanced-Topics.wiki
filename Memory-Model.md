@@ -13,3 +13,16 @@
 1. Single storage  space for local variables .``
 1. these stack spaces for local function is called stacks frame ``
 1. when the function is called from main new stack frames are created on the top of existing frame for main function .
+
+
+# Dynamic Memory - Heap Memory 
+
+allocated using new - memory allocated from Heap
+deleted using delete 
+If you got pointer using new , you have to keep track of it , i.e delete at some points
+- what if local variables ( pointer ) goes out of scope 
+- Delete too soon 
+- delete too many times
+- Never delete 
+
+
