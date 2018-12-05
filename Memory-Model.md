@@ -17,12 +17,12 @@
 
 # Dynamic Memory - Heap Memory 
 
-allocated using new - memory allocated from Heap
-deleted using delete 
-If you got pointer using new , you have to keep track of it , i.e delete at some points
-- what if local variables ( pointer ) goes out of scope 
-- Delete too soon 
-- delete too many times
-- Never delete 
+* allocated using new - memory allocated from Heap
+* deleted using delete 
+* If you got pointer using new , you have to keep track of it , i.e delete at some points
+* - what if local variables ( pointer ) goes out of scope 
+* - Delete too soon 
+* - delete too many times
+* - Never delete 
 
 
