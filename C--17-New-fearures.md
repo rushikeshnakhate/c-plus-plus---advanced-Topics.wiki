@@ -43,3 +43,9 @@ int main() {
 # simplified static assert - Need to study this in Detail
 
 
+
+#invoke method can be used to call functions  , function pointers , member pointer  - Need to check usage for this feature.
+
+invoke ( & MyClas::memberfuction , Object , param)
+
+
