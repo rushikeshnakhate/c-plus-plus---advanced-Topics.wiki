@@ -44,8 +44,12 @@ int main() {
 
 
 
-#invoke method can be used to call functions  , function pointers , member pointer  - Need to check usage for this feature.
+# #invoke method can be used to call functions  , function pointers , member pointer  - Need to check usage for this feature.
 
 invoke ( & MyClas::memberfuction , Object , param)
+
+
+
+
 
 
