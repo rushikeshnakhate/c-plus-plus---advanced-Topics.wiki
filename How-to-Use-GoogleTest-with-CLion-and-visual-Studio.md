@@ -59,7 +59,7 @@ Why to Use Google Mock
 * use DISABLE_ prefix to disable the test case 
 
 
-Command Line Arguments 
+**Command Line Arguments **
 
 gtest --help 
 
@@ -75,7 +75,7 @@ _Test Selections commands  _
 
 
 
-_Test Execution  commands_
+__Test Execution  commands__
 --gtest_repeat=count - We can run same case multiple time 
 --gtest_shuffle 
 --gtest_random_seed=number
