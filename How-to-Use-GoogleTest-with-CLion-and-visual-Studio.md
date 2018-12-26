@@ -97,3 +97,14 @@ and many more.....
 
 
 
+
+## Three parts of Unit Test - called AAA
+
+Unit test should be divided as 
+* Arrange - Set Up Pre-Condition, Dependencies and input . It also initialize fake Objects and set up its behavior .
+* Act - Invoke the  method - Usually Single line of action exa play Button to start test 
+* Assert  - Verify the result 
+
+
+
+
