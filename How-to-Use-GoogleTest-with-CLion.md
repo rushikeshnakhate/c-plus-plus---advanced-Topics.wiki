@@ -26,3 +26,27 @@ target_link_libraries(EXECUTABLE_NAME gtest gtest_main)
 
 #Link with GoogleMock
 target_link_libraries(EXECUTABLE_NAME gmock gmock_main)
+
+
+
+
+
+# Google Test Details 
+* parameterized test 
+* Report generation 
+* Different Options of Assertion 
+
+
+Real World Unit Testing issue 
+ Dependencies - which takes lots of time and we cannot use them while Unit testing , So we need to use Google-Mock to remove dependencies 
+Why to Use Google Mock 
+* Remove Dependencies 
+* Reduce Run Time 
+* I can create good test coverage since we can control fake objects ( dependencies ) 
+
+
+
+
+
+
+
