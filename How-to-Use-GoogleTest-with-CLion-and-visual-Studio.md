@@ -31,6 +31,10 @@ target_link_libraries(EXECUTABLE_NAME gmock gmock_main)
 
 
 
+# Visual Studio  - Check videos here - its simple and straight forward
+ boqian.weebly.com
+
+
 # Google Test Details 
 * parameterized test 
 * Report generation 
