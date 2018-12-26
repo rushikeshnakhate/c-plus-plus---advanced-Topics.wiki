@@ -1,6 +1,7 @@
 1.Git clone the google-test C++ test framework
-
 From https://github.com/google/googletest.git
+
+
 2.Include the google-test directories
 
 #Add the google test subdirectory
@@ -11,6 +12,7 @@ include_directories(PATH_TO_GOOGLETEST/googletest/include)
 
 #include the googlemock/include dir
 include_directories(PATH_TO_GOOGLETEST/googlemock/include)
+
 
 
 
