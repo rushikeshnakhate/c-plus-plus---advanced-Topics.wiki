@@ -64,6 +64,7 @@ Why to Use Google Mock
 gtest --help 
 
 _Test Selections commands  _
+
   --gtest_filter 
           xyztest
           xyztest*
@@ -71,11 +72,13 @@ _Test Selections commands  _
     Run all the test starting with xyz.* startingwith abc* except xyz.old , Please note separated by :
           zyz.*:abc.*:-xyz.old 
 
+
   --gtest_also_run_disabled_tests
 
 
 
 __Test Execution  commands__
+
 --gtest_repeat=count - We can run same case multiple time 
 --gtest_shuffle 
 --gtest_random_seed=number
@@ -83,6 +86,7 @@ __Test Execution  commands__
 
 
 _Test Output Commands_
+
 --gtest_colir - On/OFF/Auto
 --gtest_print_time 
 --gtest_output=xml
