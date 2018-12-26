@@ -63,7 +63,7 @@ Why to Use Google Mock
 
 gtest --help 
 
-_Test Selections commands  _
+**_Test Selections commands  _**
 
   --gtest_filter 
           xyztest
@@ -77,7 +77,7 @@ _Test Selections commands  _
 
 
 
-__Test Execution  commands__
+**__Test Execution  commands__**
 
 --gtest_repeat=count - We can run same case multiple time 
 --gtest_shuffle 
@@ -85,7 +85,7 @@ __Test Execution  commands__
 
 
 
-_Test Output Commands_
+**_Test Output Commands_**
 
 --gtest_colir - On/OFF/Auto
 --gtest_print_time 
