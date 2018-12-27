@@ -182,7 +182,7 @@ ASSERT_EQ(x,y) <<" this is test to compare";
 
 
 
-## Creating Text Fixture 
+## Creating Text Fixture - To reduce the code - Duplication 
 
 
 class MyFixTure : public ::testing::Test {
@@ -202,5 +202,28 @@ TEST_F( MyFixTure , This_IS_TEST )  {
 
 
 
+
+
+
+## Using Parameterized Test  - it has three steps as below 
+
+
+
+
+* Define Fixture 
+class MyFixture : public :: testing::TestWithParam<int> {
+
+};
+
+
+* Instead of Using TEST use TEST_P
+TEST_P(MyFixture ,TestCaseBName) {
+Foo fooObj;
+EXPECT_TRUE( fooObj.Method(getParam() );
+}
+
+
+* Instantiate test case 
+InSTANTIATE_TEST_CASE_P ( InstantiationName,MyFixtute,::testing::values(1,2,3,4));
 
 
