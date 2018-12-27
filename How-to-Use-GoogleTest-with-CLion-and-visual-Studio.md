@@ -108,3 +108,28 @@ Unit test should be divided as
 
 
 
+
+
+
+## Assert - 
+* Multiple macros for checks 
+* Generally at the end of test 
+* ideally one per test 
+
+ASSERT - Fatal Failure abort current function 
+EXPECT - non-fatal Failures - Does not abort current function 
+
+
+
+
+## String Assertion - Generaly EXPECT_EQ/ASSERT_EQ works fine but for char style we need to use below assert
+ASSERT_STREQ( str1, str2);
+EXPECT_STREQ( str1, str2);
+
+
+ASSERT_STRNE ( str1, str2);
+EXPECT_STRNE ( str1, str2);
+
+ASSERT_STRCASENE ( str1, str2);
+EXPECT_STRCASENE ( str1, str2);
+
