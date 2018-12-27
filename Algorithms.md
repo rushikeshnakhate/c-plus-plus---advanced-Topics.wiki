@@ -5,6 +5,16 @@
 * Double Circular Link List 
 
 
+### Operation in Link List 
+*  Creation of new node 
+*  Insertion 
+*  Deletion 
+*  Searching 
+*  Revert the direction of all Link 
+*  Count the number of nodes 
+*  Concatenation of two liked list 
+*  Print the linked list in reverse direction 
+
 Complexity - Measure of how fast algorithm is 
 
 
