@@ -122,7 +122,9 @@ EXPECT - non-fatal Failures - Does not abort current function
 
 
 
-## String Assertion - Generaly EXPECT_EQ/ASSERT_EQ works fine but for char style we need to use below assert
+## String Assertion 
+
+Generally EXPECT_EQ/ASSERT_EQ works fine but for char style we need to use below assert
 ASSERT_STREQ( str1, str2);
 EXPECT_STREQ( str1, str2);
 
@@ -133,3 +135,47 @@ EXPECT_STRNE ( str1, str2);
 ASSERT_STRCASENE ( str1, str2);
 EXPECT_STRCASENE ( str1, str2);
 
+
+
+## Exception Assertion 
+
+for specific exception 
+
+ASSERT_THROW ( statement , Exception_Type);
+EXPECT_THROW ( statement , Exception_Type);
+
+for any exception 
+
+EXPECT_ANY_THROW ( statement ) ;
+ASSERT_ANY_THROW ( statement ) ;
+
+
+to confirm no exception thrown
+
+EXPECT_NO_THROW ( statement ) ;
+ASSERT_NO_THROW ( statement ) ;
+
+
+
+
+## Predicate Assertion 
+
+it has method which can retrun true and false and which can return some values 
+
+ASSERT_PRED1( IsEvenNumber,num);
+
+EXPECT_PRED1( IsEvenNumber,num);
+
+
+ASSERT_PRED2( IsMutuallyPrime,a,b);
+
+EXPECT_PRED2( IsMutuallyPrime,a,b);
+
+
+
+
+
+
+Adding Custom Message 
+
+ASSERT_EQ(x,y) <<" this is test to compare";
