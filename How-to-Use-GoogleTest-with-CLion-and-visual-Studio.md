@@ -179,3 +179,28 @@ EXPECT_PRED2( IsMutuallyPrime,a,b);
 ## Adding Custom Message 
 
 ASSERT_EQ(x,y) <<" this is test to compare";
+
+
+
+## Creating Text Fixture 
+
+
+class MyFixTure : public ::testing::Test {
+
+virtual void SetUp() { //common COde Here }
+
+virtual void TearDown () {//common code Here }
+
+};
+
+TEST_F( MyFixTure , This_IS_TEST )  {
+
+//Test Case Data 
+
+};
+
+
+
+
+
+
