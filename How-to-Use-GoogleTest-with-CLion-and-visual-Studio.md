@@ -37,7 +37,7 @@ target_link_libraries(EXECUTABLE_NAME gmock gmock_main)
  boqian.weebly.com
 step1-
 * Compile the GoogleTest Libs after downloading from GitHub as below 
- * crate a new project in visual studio and add gmock_main.cc , gmock_all.cc
+ * crate a new project in visual studio and add gmock_main.cc , gmock_all.cc gtest_all.cc , gtest_main.cc
  * select project - properties - General - Configuration Type - Static Library - Build it 
  * Now Build the GoogleTest Library 
 
