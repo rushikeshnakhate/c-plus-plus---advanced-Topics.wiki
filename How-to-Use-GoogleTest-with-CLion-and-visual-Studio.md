@@ -40,8 +40,14 @@ step1-
  * crate a new project in visual studio and add gmock_main.cc , gmock_all.cc gtest_all.cc , gtest_main.cc
  * Left Click on Project -> Properties -> c/C++ -> Precompiled Headers - say No and save it
  * Left Click on Project -> Properties -> c/C++ -> General -> Additional Include directories -> set two path as below  for gtest and two for gmock
-C:\Users\UserName\Downloads\googletest-master\googletest-master\googletest
-C:\Users\UserName\Downloads\googletest-master\googletest-master\googletest\include
+
+* * C:\Users\UserName\Downloads\googletest-master\googletest-master\googletest
+* * C:\Users\UserName\Downloads\googletest-master\googletest-master\googletest\include
+
+* * C:\Users\UserName\Downloads\googletest-master\googletest-master\googlemock
+* * C:\Users\UserName\Downloads\googletest-master\googletest-master\googlemock\include
+
+
  * select project - properties - General - Configuration Type - Static Library - Build it 
  * Now Build the GoogleTest Library 
 
