@@ -71,6 +71,6 @@ int main(int argc , char **argv )
 * You should use the first method when you are initializing non-static const variables (at the constructor). 
 * That is the only way you can modify those kinds of member variables (unless you are using C++11).
 * Static member variables can be initialized by using proper scope resolution operators (outside the class)
-Method 2 C++11 started supporting
+* Method 2 C++11 started supporting
 
 
