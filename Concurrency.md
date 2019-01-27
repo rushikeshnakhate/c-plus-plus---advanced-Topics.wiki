@@ -57,15 +57,20 @@ int main(int argc , char **argv )
 * float float_var_2;
 * public:
 *        Test();
-* }
+* };
 * In cpp would be:
 * Test::Test() : int_var_1(100), float_var_2(1.5f) {}
 
-
 ## Method-2
+* class  Test  {
+  unsigned int MAX_OBJECT = 4;
+* };
 
-* You should use the first method when you are initializing non-static const variables (at the constructor). That is the only way you can modify those kinds of member variables (unless you are using C++11).
 
+
+* You should use the first method when you are initializing non-static const variables (at the constructor). 
+* That is the only way you can modify those kinds of member variables (unless you are using C++11).
 * Static member variables can be initialized by using proper scope resolution operators (outside the class)
+Method 2 C++11 started supporting
 
 
