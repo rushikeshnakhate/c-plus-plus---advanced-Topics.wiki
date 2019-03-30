@@ -12,7 +12,7 @@ _Note that there are two spaces before and after the log keyword._
 
 
 Now run the project by calling Pybot script and passing the testsuites folder as an argument. You should get something similar to the following screenshot:
-[         c-plus-plus---advanced-Topics/3033OS_02_01.jpg       ](         c-plus-plus---advanced-Topics/3033OS_02_01.jpg       )
+
 
 
 This confirms that the project has run successfully. You can view the results and log from generated HTML pages and perform future calculations over the data by using the XML file.
