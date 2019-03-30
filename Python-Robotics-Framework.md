@@ -3,7 +3,7 @@ Inside this, create a folder named testsuites, this will contain all the test co
 Within the testsuites folder create a file, Test_Case_1.txt, with the following contents:
 
 
-"***Test Cases***"
+" *** Test Cases *** "
 
 "First Test Action  log  this is a basic test"
 
