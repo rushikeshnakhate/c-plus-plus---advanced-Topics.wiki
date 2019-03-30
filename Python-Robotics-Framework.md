@@ -12,7 +12,7 @@ _Note that there are two spaces before and after the log keyword._
 
 
 Now run the project by calling Pybot script and passing the testsuites folder as an argument. You should get something similar to the following screenshot:
-
+[         c-plus-plus---advanced-Topics/3033OS_02_01.jpg       ](         c-plus-plus---advanced-Topics/3033OS_02_01.jpg       )
 
 
 This confirms that the project has run successfully. You can view the results and log from generated HTML pages and perform future calculations over the data by using the XML file.
@@ -49,5 +49,6 @@ Another test.txt
 
 
 Running the pybot in the application folder will result in creation of different testsuites in the report based on the order of their presence in the file system. The following screenshot shows the file structure of a Robot Framework test:
+[https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics.git/3033OS_02_01.jpg](https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics.git/3033OS_02_01.jpg)
 
 
