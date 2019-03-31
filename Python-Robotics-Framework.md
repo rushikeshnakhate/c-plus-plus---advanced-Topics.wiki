@@ -15,6 +15,9 @@ Now run the project by calling Pybot script and passing the testsuites folder as
 
 
 
+
+
+
 This confirms that the project has run successfully. You can view the results and log from generated HTML pages and perform future calculations over the data by using the XML file.
 
 
@@ -68,3 +71,25 @@ For example, tests contained in
  testsuites/2__different_file_formats/2__a_tsv_file_test.txt will be nested, which can better be explained from the following screenshot:
 
 ![https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/logs.jpg](https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/logs.jpg)
+
+
+
+
+
+
+
+
+
+
+
+## TEST RANDOMIZATION
+Sometimes, there may be requirement to explicitly disregard the execution order and run tests in random order. In that case, you can use the randomize option in the pybot command. This has the following options:
+
+To randomize all the test suites as well as the tests contained within them:
+pybot --randomize All all_tests
+To randomize suites without affecting the tests contained within the lowest level suite:
+pybot --randomize suites all_tests
+To randomize only the tests within the suites, the suite execution order is unchanged:
+pybot --randomize tests all_tests
+To remove any randomization, if set in the command line:
+pybot --randomize none all_tests
