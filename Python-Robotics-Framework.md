@@ -149,3 +149,83 @@ Example for HTML format
   `</tr>`
 `</table>`
 
+
+
+## Test configuration files
+
+The test configuration files apart from the actual test files and folders are:
+Suite initialization files
+A folder in the Robot Framework denotes a test suite for all the files and subfolders contained in it. As there is no way to specify metadata of the test suite except for the folder name, there is a provision for special files that pertain to the folder in which they are placed. As with specifying a directory as a module in Python, initialization files have to be named as __init__ and their extension can be any valid extensions allowed by the Robot Framework. The format of these files is the same as test case files, but apart from few exceptions, the test case options are not allowed.
+
+The configuration specified here overlaps with the allowable configuration in test case files as well in case of defining tags, setup, and teardown actions as well as test case timeouts. However, the changes overridden in these files are applicable to the entire test suite in which this initialization file exists.
+
+One setting that deserves a considerable mention is the presence of suite setup and teardown. These only get executed once before and after the execution of all the tests present in the given test suite as well as in any sub-test suites as well. Also, if there are any sub test suites within the test suite, then the initialization files of these will be run likewise too. An example for this could be as follows:
+
+| Setting | Value | Value |
+
+| Documentation | suite init file |
+
+| Suite Setup | Log | This is the setup method for the entire suite |
+
+| Force Tags | example |
+
+| Suite Teardown | Log | This suite has ended |
+
+
+## External variable files
+The variables are defined as ${Variable Name} for normal, single-valued variables and as @{Variable Name} for a variable containing a list of different values.
+
+## STRUCTURE
+
+A variable file can typically store a large amount and type of variables. For example a variable file can have the following structure that declares various types of variables:
+
+_*** Variables *** _
+_${Weather}  London  Cloudy  25 _
+_${humidity}  75 _
+_${MARKS}  65.5 _
+_@{DAYS}  Monday  Wednesday  Friday  Sunday_
+
+
+## PYTHON/JAVA FILES CONTAINING VARIABLES
+The variables can also be created in a Python or a Java file as in certain cases a Python or a Java class might need to save some dynamic data value at runtime, which can be passed to the tests in need. Only restrictive thing is that the python class name should be the same as its module and the Java class must not be in any kind of package.
+
+The easiest way to do this is to place the Python/ Java source in the same location as the test file itself (but is not recommended if you are having a separate application or a large number of tests/scripts). 
+
+If you need to refer some value from external service or application, then the source file used can be referred to populate its variables which can be used in the tests.
+
+For instance, a hash can be set/modified as variable in the Python file as:
+_person = { 'name' : 'John Doe','age' : '26', 'grade' : 'A', 'gpa' : 8.9 }_
+
+And in a Java file it can be modified as:
+_public String name = "Robot Framework";_
+
+
+
+Also, it can be used in the tests as:
+_*** Setting ***_
+_Variables  python_file.py_
+_Variables  JavaFile.java_
+_...._
+_*** Test Cases ***_
+_..._
+  _Log  For ${person['name']}, the grade obtained was ${person['grade']}_
+  _Log  You are using ${name}_
+
+
+Just as with any other variable defined in the test itself the variables specified in these programs can be used.
+
+In a similar manner, there is a provision for getting variables from a special function in the Python/Java code as get_variables/getVariables. The variables have to be prefixed with LIST keyword failing, which they will be assumed as scalars and can only have a single value.
+
+TIP
+_The variables as well as function setting these variable are visible to the Robot Framework tests if they have default or higher scope in the classes._
+
+_While the variable defined in Java is usable only with Jython runtime, one can use the Python file in any Robot Framework runtime, as all runtimes basically descend from Python._
+
+
+
+To use the variables present in a resource file into a test case, variables keyword followed by the absolute or relative path to the variable file (the .class or .py as the case may be) can be given. And the variables defined in the variable file can be used as they were defined in the variables table within the file itself like the following:
+
+_*** Setting ***_
+_Variables  path/to/variablefile.py_
+_Variables path/to/java_file.class_
+
