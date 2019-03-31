@@ -202,14 +202,21 @@ _public String name = "Robot Framework";_
 
 
 Also, it can be used in the tests as:
-_*** Setting ***_
-_Variables  python_file.py_
-_Variables  JavaFile.java_
-_...._
-_*** Test Cases ***_
-_..._
-  _Log  For ${person['name']}, the grade obtained was ${person['grade']}_
-  _Log  You are using ${name}_
+`*** Setting ***`
+
+`Variables  python_file.py`
+
+`Variables  JavaFile.java`
+
+`....`
+
+`*** Test Cases ***`
+
+`...`
+
+  `Log  For ${person['name']}, the grade obtained was ${person['grade']}`
+
+  `Log  You are using ${name}`
 
 
 Just as with any other variable defined in the test itself the variables specified in these programs can be used.
@@ -225,7 +232,8 @@ _While the variable defined in Java is usable only with Jython runtime, one can 
 
 To use the variables present in a resource file into a test case, variables keyword followed by the absolute or relative path to the variable file (the .class or .py as the case may be) can be given. And the variables defined in the variable file can be used as they were defined in the variables table within the file itself like the following:
 
-_*** Setting ***_
-_Variables  path/to/variablefile.py_
-_Variables path/to/java_file.class_
+`*** Setting ***`
 
+`Variables  path/to/variablefile.py`
+
+`Variables path/to/java_file.class`
