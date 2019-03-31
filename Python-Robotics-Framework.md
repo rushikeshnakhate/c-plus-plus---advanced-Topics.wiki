@@ -137,15 +137,15 @@ So far, it has been demonstrated that whitespaces play an important role in conf
 
 
 Example for HTML format 
-<table>
-  <th>Test Case</th>
-  <th>Action</th>
-  <th>Argument</th>
-  <th>Argument</th>
-  <tr>
-    <td>First Test Action</td>
-    <td>Log</td>
-    <td>This is a test written in HTML</td>
-  </tr>
-</table>
+`<table>`
+  `<th>Test Case</th>`
+  `<th>Action</th>`
+  `<th>Argument</th>`
+  `<th>Argument</th>`
+  `<tr>`
+    `<td>First Test Action</td>`
+    `<td>Log</td>`
+    `<td>This is a test written in HTML</td>`
+  `</tr>`
+`</table>`
 
