@@ -50,8 +50,7 @@ Another test.txt
 
 Running the pybot in the application folder will result in creation of different testsuites in the report based on the order of their presence in the file system. The following screenshot shows the file structure of a Robot Framework test:
 
-image::https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/3033OS_02_01.jpg[https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/3033OS_02_01.jpg]
-
+![https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/3033_01_03.jpg](https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/3033_01_03.jpg)
 
 After running, the tree command lists out the file/folder hierarchy. Here, the Robot Framework will infer the test hierarchy, group the tests, and nest test suites in form of files and folders. From this example, you can observe the following:
 
@@ -60,7 +59,7 @@ After running, the tree command lists out the file/folder hierarchy. Here, the R
 . The folders such as 1__first_test beneath the testsuites folder will act as nested test suites.
 
 . The test files contained within these folders will be the further nested test suites.
-
+![https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/logs.jpg](https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics/blob/master/logs.jpg)
 
 Test suite hierarchy is detailed in the log file. In order to organize the results, it is important to ensure proper naming. So, instead of using spaces, underscore "_" should be used (as demonstrated in the preceding example).
 In order to get proper ordering irrespective of the test names, prefixing the test configuration with numbers can be done.
