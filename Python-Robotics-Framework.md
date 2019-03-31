@@ -93,3 +93,33 @@ To randomize only the tests within the suites, the suite execution order is unch
 pybot --randomize tests all_tests
 To remove any randomization, if set in the command line:
 pybot --randomize none all_tests
+
+
+
+In case of applying proper naming conventions like the following example, the example's test hierarchy will result in more understandable tests and the execution order of the tests can be easily predetermined. You can now easily infer the order of execution and hierarchy that will be present in the following order:
+
+application/
+
+testsuites/
+
+1__Software_initialization.txt
+
+2__main_screen_checks.txt
+
+3__test_aux_controls/
+
+1__check_user_details.txt
+
+2__check_aux_control.txt
+
+4__check_values/
+
+1__primary_values.txt
+
+2__footer.txt
+
+3__links_to_other_controls.txt
+
+....
+
+It is noteworthy that the only exception to this naming rule is in form of initialization files, which are named as __init__ followed by the extension as used in other test files. As there is only one init file per folder, it is clear that such a file contains information about its folder and the information contained in it pertains to the test suite itself.
