@@ -123,3 +123,29 @@ testsuites/
 ....
 
 It is noteworthy that the only exception to this naming rule is in form of initialization files, which are named as __init__ followed by the extension as used in other test files. As there is only one init file per folder, it is clear that such a file contains information about its folder and the information contained in it pertains to the test suite itself.
+
+
+## Test file structure
+
+So far, it has been demonstrated that whitespaces play an important role in configuration files. The test configuration is written in a tabular format with each column having separate elements such as test element. The Robot Framework allows flexibility in specifying the separations among the different columns in a test file as well as supporting different formats for the test files, which you can choose at your discretion. Note that depending upon the file extension; a suitable parser is selected during runtime. Some of the supported formats are as follows:
+
+* HTML
+* TSV
+* Plaintext
+* Piped text
+* RestructuredText
+
+
+Example for HTML format 
+<table>
+  <th>Test Case</th>
+  <th>Action</th>
+  <th>Argument</th>
+  <th>Argument</th>
+  <tr>
+    <td>First Test Action</td>
+    <td>Log</td>
+    <td>This is a test written in HTML</td>
+  </tr>
+</table>
+
