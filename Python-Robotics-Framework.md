@@ -241,3 +241,32 @@ To use the variables present in a resource file into a test case, variables keyw
 `Variables  path/to/variablefile.py`
 
 `Variables path/to/java_file.class`
+
+
+
+
+## Resource files
+Resource files are necessity when there is need to save the variable data as well as higher level user keywords. The term user keyword will be explained in this book later on, but it is suffice to say that a user keyword is basically a keyword that is not present in any library but in the same file or an external resource file.
+
+### STRUCTURE
+
+The resource file cannot have test cases. Apart from this, it is the same as the test case file. In the actual test case file, this file will have to be imported by the name of Resource under the settings table. After specifying the resource, the file path has to be submitted, which can be absolute or relative to the test case in question.
+
+As mentioned, the resource files specify the variables and custom user keywords, so it contain the tables for the variable definition and keyword definition along with the settings table that can allow for import of some external library as the user keywords might be there to act as an alias for some external library. An example of resource file can be as follows:
+
+
+`*** Settings ***`
+
+`Resource  Path/to/another_resource`
+
+
+`*** Variable ***`
+
+`${USER}  Test user`
+
+
+`*** Keyword ***`
+
+`Print welcome message for  [Arguments]  ${USER}`
+
+    `Log  Welcome ${USER}!`
