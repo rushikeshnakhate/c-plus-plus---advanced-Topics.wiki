@@ -179,11 +179,15 @@ The variables are defined as ${Variable Name} for normal, single-valued variable
 
 A variable file can typically store a large amount and type of variables. For example a variable file can have the following structure that declares various types of variables:
 
-_*** Variables *** _
-_${Weather}  London  Cloudy  25 _
-_${humidity}  75 _
-_${MARKS}  65.5 _
-_@{DAYS}  Monday  Wednesday  Friday  Sunday_
+`*** Variables *** `
+
+`${Weather}  London  Cloudy  25 `
+
+`${humidity}  75 `
+
+`${MARKS}  65.5 `
+
+`@{DAYS}  Monday  Wednesday  Friday  Sunday`
 
 
 ## PYTHON/JAVA FILES CONTAINING VARIABLES
