@@ -49,6 +49,6 @@ Another test.txt
 
 
 Running the pybot in the application folder will result in creation of different testsuites in the report based on the order of their presence in the file system. The following screenshot shows the file structure of a Robot Framework test:
-[https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics.git/3033OS_02_01.jpg](https://github.com/rushikeshnakhate/c-plus-plus---advanced-Topics.git/3033OS_02_01.jpg)
+[         c-plus-plus---advanced-Topics/3033OS_02_01.jpg       ](         c-plus-plus---advanced-Topics/3033OS_02_01.jpg       )
 
 
