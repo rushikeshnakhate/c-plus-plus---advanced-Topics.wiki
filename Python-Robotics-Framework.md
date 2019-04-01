@@ -270,3 +270,73 @@ As mentioned, the resource files specify the variables and custom user keywords,
 `Print welcome message for  [Arguments]  ${USER}`
 
     `Log  Welcome ${USER}!`
+
+
+
+The creation of keywords adds to the available syntax in the tests and inside the test file, this can easily be used.
+
+
+
+
+`*** Settings ***`
+
+`Resource  path/to/resource_file.txt`
+
+
+`*** Test Cases ***`
+
+`Test user defined keyword loaded from resource file`
+
+  `Print welcome message for  Mister President`
+
+
+
+
+
+
+
+
+
+
+
+## Test setup and teardown
+During testing, there is a need for performing certain tasks that have to be carried out at specific times during the execution of the tests. These operations are typically carried out before and after the tests. These are known as test setup and teardown (often known as pre-conditions and post-condition) and are present universally across different structured tests, such as unit, functional, and even acceptance testing.
+
+A test setup occurs before the beginning of a test and a test teardown occurs after the execution of a test. It is worth mentioning that a test teardown runs after the test irrespective of whether it is a success or a failure. The only condition when it will not execute is the unconditional termination of the test, which occurs during a test error. These portions of test contain pre-conditions needed for tests such as opening of the web browser to a particular page, setting up a database connection and so on. And when the test gets completed, closing the opened connections, browsers, or resources and ensuring any further operation do not carry any repercussions of the actions undertaken during the tests.
+
+Role of setup/teardown in automated testing are as follows:
+
+* Setup Test Environment
+* Create test environment
+* Load initial test data
+* Repeat for each test
+* Set up individual test requirements
+* Perform operations and assert conditions
+* Clean up resources used for test
+* Summarize/save useful information
+* Restore environment state to its initial condition
+* Analysis of the test execution
+
+
+The setup and teardown operations can be applied to both test as well as test suite level. It is not applicable within the tests. If there is a need to insert it between different statements in the tests, there are chances that the tests are not written correctly and the test structure needs to be relooked and refactored into smaller tests and parameterized according to the requirements pertain to stories for individual tests.
+
+Being a robust framework in itself, the Robot Framework offers the capabilities of using these operations under both test suites as well as individual tests. For test suite, one can use the initialization file and for individual tests. The settings table in the test file itself can be utilized that can contain test setup and test teardown settings or even inside the test case itself in form of setup and teardown action. Using None after specifying a condition signifies that particular operation is not possible. A brief overview of some feature is provided as follows:
+
+`*** Settings ***`
+
+`Test Setup  Open database connection`
+
+`.....`
+
+`*** Test Case ***`
+
+`Some test case  [teardown]  Close connection`
+
+
+`Case without teardown  [teardown]  NONE`
+
+
+`Alternative names  [Precondition]  some conditions`
+
+    `[Postcondition]  Cleanup this mess`
+
