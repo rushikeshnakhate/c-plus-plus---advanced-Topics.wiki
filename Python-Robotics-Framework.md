@@ -340,3 +340,6 @@ Being a robust framework in itself, the Robot Framework offers the capabilities 
 
     `[Postcondition]  Cleanup this mess`
 
+
+
+The test setup and teardown thus offer a way for us to take the repetitive portions of tests at a single place and do not repeat same set of instructions all over the place, thus setting up scene for test automation and re-use through test parameterization.
