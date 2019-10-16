@@ -15,13 +15,7 @@
 1. when the function is called from main new stack frames are created on the top of existing frame for main function .
 
 
-# Rule of five 
 
-* copy constructor
-* copy assignment operator 
-* destructior
-* move constructor 
-* move assignment operator  
 
 # Dynamic Memory - Heap Memory 
 
@@ -34,3 +28,10 @@
 * - Never delete 
 
 
+# Rule of five 
+
+* copy constructor
+* copy assignment operator 
+* destructior
+* move constructor 
+* move assignment operator  
