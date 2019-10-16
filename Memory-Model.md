@@ -49,6 +49,36 @@ of if we do not want to get copy we use to make copy contructor private in old d
 We could also use deep copy ,we could also implement shallow copy and then keep a count and based on count call detructor to delete , this is what is being achieved in modern c++ with smart pointers .
 
 
+smart pointers are automatically initialized to nullptr 
+* unique_ptr - low overhead - only thing is cannot copy but we can use std::move 
+* shared_ptr - this can be shared and it keep the count when count is zero last destructor delete memory 
+* weak_ptr - 
 
+Example:
+class Resource{};
+
+class Person {
+  Resource *ptr ;
+  ~Person() ;
+};
+
+~Person::Person() {
+ delete ptr ;
+ ptr= new Resource ();
+}
+
+======================With smart Pointer========
+class Resource{};
+class Person {
+std::shared_ptr<Resource>ptr ;
+  ~Person() ;
+};
+
+~Person::Person() {
+ ptr.reset ()
+ ptr = std::make_shared<Resource>() ;
+}
+
+ 
 
 
