@@ -55,29 +55,32 @@ smart pointers are automatically initialized to nullptr
 * weak_ptr - 
 
 Example:
-class Resource{};
+ class Resource{};
 
-class Person {
-  Resource *ptr ;
-  ~Person() ;
-};
+ class Person {
+   Resource *ptr ;
+   ~Person() ;
+ };
 
-~Person::Person() {
- delete ptr ;
- ptr= new Resource ();
-}
+ ~Person::Person() {
+  delete ptr ;
+  ptr= new Resource ();
+ }
 
 ======================With smart Pointer========
-class Resource{};
-class Person {
-std::shared_ptr<Resource>ptr ;
-  ~Person() ;
-};
 
-~Person::Person() {
- ptr.reset ()
- ptr = std::make_shared<Resource>() ;
-}
+ class Resource{};
+ class Person {
+ std::shared_ptr<Resource>ptr ;
+   ~Person() ;
+ };
+
+ ~Person::Person() {
+  ptr.reset ()
+  ptr = std::make_shared<Resource>() ;
+ }
+
+
 
  
 
