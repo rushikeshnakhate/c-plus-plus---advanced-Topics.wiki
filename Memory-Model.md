@@ -84,7 +84,7 @@ Example for shared_ptr
 
  class Person {
 
- std::shared_ptr<Resource>ptr ;
+ std::shared_ptr <Resource> ptr ;
 
    ~Person() ;
  };
