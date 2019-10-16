@@ -51,10 +51,15 @@ We could also use deep copy ,we could also implement shallow copy and then keep 
 
 smart pointers are automatically initialized to nullptr 
 * unique_ptr - low overhead - only thing is cannot copy but we can use std::move 
-* shared_ptr - this can be shared and it keep the count when count is zero last destructor delete memory 
-* weak_ptr - 
 
-Example:
+
+
+
+
+
+
+* shared_ptr - this can be shared and it keep the count when count is zero last destructor delete memory 
+Example for shared_ptr
  class Resource{};
 
  class Person {
@@ -81,7 +86,10 @@ Example:
  }
 
 
-
+so when ptr is copied or passed to function counter is increased automatically and decremented when goes out of scope . 
  
 
 
+
+
+* weak_ptr 
