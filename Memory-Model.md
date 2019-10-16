@@ -65,12 +65,16 @@ Example for shared_ptr
 
  class Person {
    Resource *ptr ;
+
    ~Person() ;
  };
 
  ~Person::Person() {
+
   delete ptr ;
+
   ptr= new Resource ();
+
  }
 
 
@@ -79,13 +83,18 @@ Example for shared_ptr
  class Resource{};
 
  class Person {
+
  std::shared_ptr<Resource>ptr ;
+
    ~Person() ;
  };
 
  ~Person::Person() {
+
   ptr.reset ()
+
   ptr = std::make_shared<Resource>() ;
+
  }
 
 
