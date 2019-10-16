@@ -60,6 +60,7 @@ smart pointers are automatically initialized to nullptr
 
 * shared_ptr - this can be shared and it keep the count when count is zero last destructor delete memory 
 Example for shared_ptr
+
  class Resource{};
 
  class Person {
@@ -72,9 +73,11 @@ Example for shared_ptr
   ptr= new Resource ();
  }
 
+
 ======================With smart Pointer========
 
  class Resource{};
+
  class Person {
  std::shared_ptr<Resource>ptr ;
    ~Person() ;
