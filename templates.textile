@@ -1,0 +1,71 @@
+Templates are resolved at compiled time - No run-time check 
+
+template function example below:
+template < class T>
+ T max(T const & t1 , T const & t2 ) {
+    return t1 < t2 ? t2 : t1 ;
+}
+
+
+Template class example as below:
+template< class T>
+class testing{
+private:
+  T total:
+public: 
+  testing ( T start): total( start) {};
+  T operatior +=( T const & t ) {
+    return total = total + t ;
+  }
+ T GetTotal () const {
+  return total ; 
+ }
+};
+
+
+
+Template Specialization 
+Template in C++is a feature. We write code once and use it for any data type including user defined data types. For example, sort() can be written and used to sort any data type items. A class stack can be created that can be used as a stack of any data type.
+What if we want a different code for a particular data type? Consider a big project that needs a function sort() for arrays of many different data types. Let Quick Sort be used for all datatypes except char. In case of char, total possible values are 256 and counting sort may be a better option. Is it possible to use different code only when sort() is called for char data type?
+It is possible in C++ to get a special behavior for a particular data type. This is called template specialization.
+
+Example below
+#include <iostream> 
+using namespace std; 
+  
+template <class T> 
+class Test 
+{ 
+  // Data memnbers of test 
+public: 
+   Test() 
+   { 
+       // Initialization of data members 
+       cout << "General template object \n"; 
+   } 
+   // Other methods of Test 
+}; 
+  
+template <> 
+class Test <int> 
+{ 
+public: 
+   Test() 
+   { 
+       // Initialization of data members 
+       cout << "Specialized template object\n"; 
+   } 
+}; 
+  
+int main() 
+{ 
+    Test<int> a; 
+    Test<char> b; 
+    Test<float> c; 
+    return 0; 
+} 
+
+
+Specialized template object
+General template object
+General template object
