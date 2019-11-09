@@ -1,0 +1,82 @@
+Given only a pointer to a node to be deleted in a singly linked list, how do you delete it?
+
+// C++ program to demonstrate the use of std::min 
+#include <iostream> 
+#include <algorithm> 
+#include <vector> 
+#include <string> 
+#include<queue>
+#include<array>
+#include<algorithm>
+using namespace std;
+#include<gtest/gtest.h>
+
+
+struct  Node {
+	int data;
+	Node *next;
+} *head ;
+
+void print_elment() {
+	Node *last = head;
+	if (head == nullptr)
+		std::cout << "empty list" << std::endl;
+	while (last != nullptr) {
+		std::cout << last->data << std::endl;
+		last = last->next;
+	}
+	
+}
+Node *get_last_node() {
+	Node *last = head;
+	if (head  == nullptr) return head;
+
+
+	while (last->next != nullptr) {
+		last = last->next;
+	}
+	return last;
+}
+Node * add(const int & element) {
+	Node *n;
+	if (head == nullptr)
+	{
+		n = new Node;
+		head = n;
+	}
+	else {
+		Node *last = get_last_node();
+		n = new Node();
+		last->next = n;
+	}
+	n->next = nullptr;
+	n->data = element;
+	return n;
+}
+
+Node* get_prev_node(Node* node) {
+	Node *last = head;
+	
+	while (last != nullptr ) {
+		if (last->next == node)
+			break; 
+		last = last->next;
+	}
+	return last;
+}
+void  delete_node(Node *ptr) {
+	Node *prev_node = get_prev_node(ptr);
+	Node *node_to_be_deleted = prev_node->next;
+	prev_node->next = node_to_be_deleted->next;
+	delete node_to_be_deleted;
+}
+
+int main() {
+	Node *n0= add(10);
+	Node *n1 = add(1);
+	Node *n2 = add(2);
+	delete_node(n2);
+	print_elment();
+	return 0;
+
+}
